@@ -1,3 +1,11 @@
+- title: "The High Crusade"
+  author: "Poul Anderson"
+  tags: ["scifi", "humour", "historicalfiction"]
+  id: "338325"
+  rating: 3
+  pages: 160
+  date_read: "2026-12-29"
+
 - title: "Red Rising"
   author: "Pierce Brown"
   tags: ["scifi", "adventure", "dystopian"]
@@ -88,7 +96,7 @@
 
 - title: "A Gentleman in Moscow"
   author: "Amor Towles"
-  tags: ["fiction", "literary", "historical"]
+  tags: ["fiction", "literary", "historicalfiction"]
   id: "34066798"
   rating: 5
   pages: 495
@@ -104,7 +112,7 @@
 
 - title: "I, Claudius"
   author: "Robert Graves"
-  tags: ["fiction", "historical", "power"]
+  tags: ["fiction", "historicalfiction", "power"]
   id: "18765"
   rating: 4
   pages: 469
@@ -256,7 +264,7 @@
 
 - title: "The Complete Maus"
   author: "Art Spiegelman"
-  tags: ["non-fiction", "graphic-novel", "historical"]
+  tags: ["non-fiction", "graphic-novel", "history"]
   id: "331692"
   rating: 5
   pages: 296
