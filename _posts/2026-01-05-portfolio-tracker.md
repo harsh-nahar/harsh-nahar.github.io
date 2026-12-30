@@ -6,6 +6,8 @@ tags: ["tech", "finance"]
 image: "https://cdn.jsdelivr.net/gh/harsh-nahar/assets@main/blog-images/portfolio-tracker-post/net_worth_mainview_thumbnail.webp"
 ---
 
+> UPDATE: I no longer use this version. I've removed a lot of functions in favour of a simpler approach.
+
 ![Main View of the portfolio](https://cdn.jsdelivr.net/gh/harsh-nahar/assets@main/blog-images/portfolio-tracker-post/net_worth_linechart.webp)
 
 1. **[Overview](#overview)**

@@ -449,7 +449,7 @@ image: "https://cdn.jsdelivr.net/gh/harsh-nahar/assets/blog-assets/dark_cvbuilde
                 const safe = escapeHTML(line);
                 const parts = safe.split(':');
                 return parts.length > 1 
-                    ? `<div class="skill-row"><span class="skill-label">${parts[0]}:</span>${parts[1]}</div>`
+                    ? `<div class="skill-row"><span class="skill-label">${parts[0]}:</span>${parts.slice(1).join(':')}</div>`
                     : `<div class="skill-row">${safe}</div>`;
             }).join('');
             document.getElementById('outSkills').innerHTML = skillsArr;

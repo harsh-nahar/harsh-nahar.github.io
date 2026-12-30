@@ -128,9 +128,8 @@ A collection of utility tools. These run **100% Client-Side** (Vanilla JS). No d
 | Tool | URL | Description | Logic |
 | :--- | :--- | :--- | :--- |
 | **Salary Decoder** | `/tools/salary-decoder/` | Converts Indian CTC to In-Hand. | Accounts for PF, Gratuity, and New/Old Tax Regimes (FY25-26). |
-| **Tax Calculator** | `/tools/taxcalc2526/` | Detailed Income Tax estimation. | Includes 87A Rebate, Marginal Relief, and Surcharge capping. |
+| **Tax Calculator** | `/tools/taxcalc/` | Detailed Income Tax estimation. | Includes 87A Rebate, Marginal Relief, and Surcharge capping. |
 | **CV Builder** | `/tools/cvbuilder/` | ATS-Friendly. Private. 1-Page Focused. | Build a professional CV. |
-| **Freedom Calc** | `/tools/freedom-calculator/` | FIRE & Runway planning. | Calculates "Financial Immunity" based on burn rate. |
 
 ---
 

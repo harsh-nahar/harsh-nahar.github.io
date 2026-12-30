@@ -47,7 +47,7 @@
   
   <!-- Social Preview Meta Tags -->
   <title>{% if page.title %}{{ page.title }} - {% endif %}{{ site.title }}</title>
-  <meta name="description" content="{{ page.excerpt | default: site.description | strip_html | truncate: 160 }}">
+    <meta name="description" content="{{ page.excerpt | default: page.description | default: site.description | strip_html | truncate: 160 }}">
   
   <!-- Open Graph / Facebook / iMessage -->
   <meta property="og:type" content="website">

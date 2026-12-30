@@ -281,7 +281,7 @@ image: "https://cdn.jsdelivr.net/gh/harsh-nahar/assets/blog-assets/dark_salary.w
                             <label class="lbl text-gray-600 dark:text-gray-300">Gratuity</label>
                             <div class="info-icon">
                                 <i data-lucide="info" class="w-3.5 h-3.5"></i>
-                                <div class="tooltip-box">~4.81% of Basic Salary. This is accrued and paid only after 5 years of service.</div>
+                                <div class="tooltip-box">~4.81% of Basic Salary. Usually paid after 5 years of service (1 year for fixed-term employees).</div>
                             </div>
                         </div>
                         <input type="number" id="gratuity" class="mono-input" oninput="if(this.value.length > 12) this.value = this.value.slice(0, 12);">
@@ -400,7 +400,7 @@ image: "https://cdn.jsdelivr.net/gh/harsh-nahar/assets/blog-assets/dark_salary.w
             </div>
 
             <div class="mt-8 pt-6 border-t border-gray-100 dark:border-white/10 text-center">
-                <a href="{{ '/tools/taxcalc2526/' | relative_url }}" class="text-xs font-medium text-blue-600 dark:text-blue-400 hover:underline">
+                <a href="{{ '/tools/taxcalc/' | relative_url }}" class="text-xs font-medium text-blue-600 dark:text-blue-400 hover:underline">
                     Detailed Tax Calculation →
                 </a>
             </div>
@@ -428,7 +428,7 @@ image: "https://cdn.jsdelivr.net/gh/harsh-nahar/assets/blog-assets/dark_salary.w
           </div>
       </div>
       <p class="text-xs text-gray-400 italic">
-          <strong>Note:</strong> This calculator provides estimates based on current tax laws (FY 2025-26). Actual take-home pay may vary due to company-specific policies, exact HRA exemptions, and investment declarations.
+          <strong>Note:</strong> This calculator provides estimates based on current tax laws (FY 2026-27). Actual take-home pay may vary due to company-specific policies, exact HRA exemptions, and investment declarations.
       </p>
   </div>
 
@@ -560,11 +560,11 @@ image: "https://cdn.jsdelivr.net/gh/harsh-nahar/assets/blog-assets/dark_salary.w
         
         // Taxable Income Calculation
         const stdDed = regime === 'new' ? 75000 : 50000;
-        let taxableIncome = grossYearly + bonus - stdDed - pt;
+        let taxableIncome = grossYearly + bonus - stdDed;
         
         if(regime === 'old') {
             const inv = parse(el.taxInvestments.value);
-            taxableIncome -= inv;
+            taxableIncome -= inv + pt;
         }
         
         // Use Advanced Tax Engine
@@ -699,13 +699,13 @@ image: "https://cdn.jsdelivr.net/gh/harsh-nahar/assets/blog-assets/dark_salary.w
 
     // 2. Re-Balancers (Reduces Special Allowance to accommodate these)
     //    If you add NPS or Gratuity manually, Special decreases to keep CTC constant.
-    [el.employerPF, el.gratuity, el.otherCTCDed, el.bonus].forEach(i => {
+    [el.hra, el.employerPF, el.gratuity, el.otherCTCDed, el.bonus].forEach(i => {
         i.addEventListener('input', rebalanceSpecial);
     });
 
     // 3. Simple Calcs (Only changes Net, doesn't affect Gross)
     //    Employee PF and PT are deducted FROM Gross, so they don't change the "CTC Structure".
-    [el.hra, el.special, el.employeePF, el.pt, el.taxInvestments].forEach(i => {
+    [el.special, el.employeePF, el.pt, el.taxInvestments].forEach(i => {
         i.addEventListener('input', calculate);
     });
 
